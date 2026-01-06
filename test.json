@@ -1,0 +1,23 @@
+{
+  "admob": {
+    "open": "ca-app-pub-8911185243090613/4108562477",
+    "banner": "ca-app-pub-8911185243090613/6897898413",
+    "interstitial": "ca-app-pub-8911185243090613/3696147866",
+    "rewarded": "ca-app-pub-8911185243090613/2461983472",
+    "native": "ca-app-pub-8911185243090613/6322311203"
+  },
+  "applovin": {
+    "banner": "applovin-banner-id",
+    "interstitial": "applovin-interstitial-id",
+    "rewarded": "applovin-rewarded-id",
+    "native": "applovin-native-id"
+  },
+  "ads": {
+    "open": "ca-app-pub-8911185243090613/4108562477",
+    "banner": "ca-app-pub-8911185243090613/6897898413",
+    "interstitial": "ca-app-pub-8911185243090613/3696147866",
+    "rewarded": "ca-app-pub-8911185243090613/2461983472",
+    "native": "ca-app-pub-8911185243090613/6322311203"
+  }
+}
+
